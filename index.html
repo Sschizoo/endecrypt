@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文本加密器</title>
+  
+  <script type="module" crossorigin src="/whynot/assets/main-59f81cc9.js"></script>
+  <link rel="modulepreload" crossorigin href="/whynot/assets/encryption-98838f65.js">
+  <link rel="stylesheet" href="/whynot/assets/encryption-9610b316.css">
+</head>
+<body>
+  <div class="container">
+    <h1>文本加密器</h1>
+    <nav>
+      <a href="index.html" class="nav-link active">加密</a>
+      <a href="decrypt.html" class="nav-link">解密</a>
+    </nav>
+    <div class="form-group">
+      <label for="textInput">输入您的文本：</label>
+      <textarea id="textInput" placeholder="在此处键入或粘贴您的文本..."></textarea>
+    </div>
+    <div class="form-group">
+      <label for="fileInput">或上传文本文件：</label>
+      <input type="file" id="fileInput" accept=".txt">
+    </div>
+    <button id="encryptBtn">加密</button>
+    <div id="result" class="result hidden">
+      <p>您的文本已加密并保存。</p>
+      <label for="combinedString">组合字符串（用于分享）：</label>
+      <textarea id="combinedString" readonly></textarea>
+      <button id="copyBtn">复制到剪贴板</button>
+    </div>
+  </div>
+  
+</body>
+</html>

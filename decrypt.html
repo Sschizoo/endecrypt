@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文本解密器</title>
+  
+  <script type="module" crossorigin src="/whynot/assets/decrypt-5e081bce.js"></script>
+  <link rel="modulepreload" crossorigin href="/whynot/assets/encryption-98838f65.js">
+  <link rel="stylesheet" href="/whynot/assets/encryption-9610b316.css">
+</head>
+<body>
+  <div class="container">
+    <h1>文本解密器</h1>
+    <nav>
+      <a href="index.html" class="nav-link">加密</a>
+      <a href="decrypt.html" class="nav-link active">解密</a>
+    </nav>
+    <div class="form-group">
+      <label for="combinedStringInput">输入组合字符串：</label>
+      <textarea id="combinedStringInput" placeholder="在此处粘贴组合字符串..."></textarea>
+    </div>
+    <button id="decryptBtn">解密</button>
+    <div id="decryptionResult" class="result hidden">
+      <p>解密后的文本：</p>
+      <textarea id="decryptedText" readonly></textarea>
+      <button id="readerModeBtn">阅读模式</button>
+    </div>
+  </div>
+  
+  <!-- Reader Mode Overlay -->
+  <div id="readerMode" class="reader-mode">
+    <div class="reader-header">
+      <h2 class="reader-title">阅读模式</h2>
+      <button class="close-reader">&times;</button>
+    </div>
+    <div class="reader-content" id="readerContent"></div>
+  </div>
+  
+  
+</body>
+</html>
